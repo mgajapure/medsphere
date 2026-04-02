@@ -1,0 +1,14 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+  datasource:
+    url: jdbc:mysql://localhost:3306/medsphere_dev?useSSL=false&serverTimezone=UTC
+    username: root
+    password: password
+  jpa:
+    show-sql: true
+
+logging:
+  level:
+    com.medsphere: DEBUG
